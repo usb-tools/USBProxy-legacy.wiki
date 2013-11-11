@@ -1,4 +1,3 @@
-## Injection
 ### functions
  * int send_packet_host(byte endpoint,byte[] data, byte filters): filters can choose to apply host and/or device side filters or neither
  * int send_packet_device(byte endpoint,byte[] data, byte filters)
