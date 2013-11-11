@@ -1,6 +1,6 @@
-###[Device](Device_Architecture)
-###[Manager](Manager_Architecture)
-###[Host](Host_Architecture)
-###[Filtering](Filter_Architecture)
-###[Injection](Injection_Architecture)
+###[Device](Device-Architecture)
+###[Manager](Manager-Architecture)
+###[Host](Host-Architecture)
+###[Filtering](Filter-Architecture)
+###[Injection](Injection-Architecture)
 
