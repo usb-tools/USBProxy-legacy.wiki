@@ -6,19 +6,19 @@ A abstract device proxy class defines the interface detail below. Implementation
 
 ### functions
 * int control_request(const usb_ctrlrequest* request, int *nbytes, __u8* dataptr): for setup requests, here the data could be in or out depending on the request
-** request: the actual request header
-** nbytes: used to return the actual bytes returned for an OUT (to host) transaction
-** dataptr: buffer for extra data coming in, or to place returned data
-** return: 0 on success, nonzero on error (implementation dependent)
+    * request: the actual request header
+    * nbytes: used to return the actual bytes returned for an OUT (to host) transaction
+    * dataptr: buffer for extra data coming in, or to place returned data
+    * return: 0 on success, nonzero on error (implementation dependent)
 * int connect(): tells the proxy to connect to the device
-** return: 0 on success, nonzero on error (implementation dependent)
+    * return: 0 on success, nonzero on error (implementation dependent)
 * void disconnect(): tells the proxy to disconnect from the device
 * void reset(): tells the proxy to reset the device
 * void transfer_data(__u8 endpoint,__u8* dataptr,int length, int* transferred): transfers data on a non-0 EP
-** endpoint: endpoint to transmit to
-** dataptr: data to send, or buffer to receive returned data
-** length: size of sent data, or buffer size
-** transferred: size of data actually placed in buffer
+    * endpoint: endpoint to transmit to
+    * dataptr: data to send, or buffer to receive returned data
+    * length: size of sent data, or buffer size
+    * transferred: size of data actually placed in buffer
 * __u8 get_address(): get address of device
 * char* toString(): returns a description of the device
 * void set_callback_disconnect(void* cb):
