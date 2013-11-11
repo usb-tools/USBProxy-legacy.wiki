@@ -2,10 +2,11 @@
 The manager allows packets to be injected to each endpoint. Each packet is added to a thread safe queue specific to the endpoint, and will be read on the next pass through the endpoint relaying loop.
 
 ### Packet structure
-*byte endpoint: the endpoint it is being sent to
-*byte data[]: the actual data payload
-*bool filter: whether packet should be filtered
-*bool transmit: whether the packet should be transmitted to the host/device
+* short length: size of packet
+* byte endpoint: the endpoint it is being sent to
+* bool filter: whether packet should be filtered
+* bool transmit: whether the packet should be transmitted to the host/device
+* byte data[]: the actual data payload
 
 ### functions
  * int send_packet(packet): filters can choose to apply host and/or device side filters or neither
