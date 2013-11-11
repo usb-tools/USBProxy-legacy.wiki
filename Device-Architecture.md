@@ -1,10 +1,6 @@
 ### Overview
 A abstract device proxy class defines the interface detail below. Implementations of this class are used to communicate with a device, either physical or virtual over various mediums.
 
-### Callbacks
- * int reset(): when we need to reset to it's initial state
-
-### functions
 * int control_request(const usb_ctrlrequest* request, int *nbytes, __u8* dataptr): for setup requests, here the data could be in or out depending on the request
     * request: the actual request header
     * nbytes: used to return the actual bytes returned for an OUT (to host) transaction
@@ -21,8 +17,7 @@ A abstract device proxy class defines the interface detail below. Implementation
     * transferred: size of data actually placed in buffer
 * __u8 get_address(): get address of device
 * char* toString(): returns a description of the device
-* void set_callback_disconnect(void* cb):
-** cb: address of callback function
+* bool is_connected(): tests if device is still connected, will be called frequently to detect disconnects
 
 ### examples(that people would use or would be included as examples or whatever)
  * physical device via libusb
