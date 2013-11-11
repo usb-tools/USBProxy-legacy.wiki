@@ -1,4 +1,5 @@
 ###[Device](Device_Architecture)
+###[Host](Host_Architecture)
 ###[Filtering](Filter_Architecture)
 ###[Injection](Injection_Architecture)
-###[Host](Host_Architecture)
+###[Manager](Manager_Architecture)
