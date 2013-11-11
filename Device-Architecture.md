@@ -6,9 +6,9 @@ A abstract device proxy class defines the interface detail below. Implementation
 
 ### functions
 * int control_request(const usb_ctrlrequest* request, int *nbytes, __u8* dataptr): for setup requests, here the data could be in or out depending on the request
- * request: the actual request header
-  * nbytes: used to return the actual bytes returned for an OUT (to host) transaction
-   * dataptr: buffer for extra data coming in, or to place returned data
+    * request: the actual request header
+    * nbytes: used to return the actual bytes returned for an OUT (to host) transaction
+    * dataptr: buffer for extra data coming in, or to place returned data
     * return: 0 on success, nonzero on error (implementation dependent)
 * int connect(): tells the proxy to connect to the device
     * return: 0 on success, nonzero on error (implementation dependent)
