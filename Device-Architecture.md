@@ -11,11 +11,14 @@ A abstract device proxy class defines the interface detail below. Implementation
     * return: 0 on success, nonzero on error (implementation dependent)
 * void disconnect(): tells the proxy to disconnect from the device
 * void reset(): tells the proxy to reset the device
-* void transfer_data(\_\_u8 endpoint,\_\_u8** dataptr,int length, int* transferred): transfers data on a non-0 EP
+* void send_data(\_\_u8 endpoint,\_\_u8* dataptr,int length): sends data to device on a non zero EP
     * endpoint: endpoint to transmit to
-    * dataptr: data to send, or buffer to receive returned data
-    * length: size of sent data, or buffer size
-    * transferred: size of data actually placed in buffer
+    * dataptr: data to send
+    * length: size of data
+* void receive_data(\_\_u8 endpoint,\_\_u8** dataptr, int* length): receives data from device on a non zero EP
+    * endpoint: endpoint to transmit to
+    * dataptr: data received, caller must free
+    * length: size of data
 * __u8 get_address(): get address of device
 * char* toString(): returns a description of the device
 * bool is_connected(): tests if device is still connected, will be called frequently to detect disconnects
