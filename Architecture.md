@@ -1,4 +1,4 @@
-[Device](/Device_Architecture)
+[Device](Device_Architecture)
 
 ## Filtering
 (I'm talking here purely about filtering that takes place in the code on the BBB, a particular implementation can certainly be talking to a different device which is making the actual decisions over TCP/IP, and it certainly doesn't stop something w/in the device or host implementation adding it's own filtering.)
