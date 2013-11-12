@@ -10,7 +10,7 @@ The manager allows packets to be injected to each endpoint. Each packet is added
 
 ### functions
  * int send_packet(packet): filters can choose to apply host and/or device side filters or neither
- * int send_setup(byte[8] request,byte[] data, byte filters): it's worth mentioning here that the data should be coming back to the injection function, not to the host. However I'm not sure of a good way to implement this. If the actual host sends a setup packet while we are waiting on the response to ours, how do we know who the response goes to? The safest thing would probably be to not check the inject queue until the most recent host setup has been completed/acknowledged and vice versa.
+ * int send_setup(byte[8] request,byte[] data, byte filters): it's worth mentioning here that the data should be coming back to the injection function, not to the host. As long as the DeviceProxy has a synchronous control_request function that should not be a problem.
 
 ### examples (this interface could be use to listen for packets to inject via)
  * TCP/IP
