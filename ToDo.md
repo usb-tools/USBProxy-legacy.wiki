@@ -8,4 +8,4 @@ An incomplete list of tasks for the project:
  * FaceDancer software compatibility
  * FaceDancer hardware compatibility (possibly not worth the time/effort)
  * Relay device over ethernet
- * Fix polling CPU usage of idle relay threads
+ * Fix polling CPU usage of idle relay threads (most likely this will involve splitting each into a reader and a writer, readers can use poll, aio_suspend, or libusb sync read timeouts to wait for input and sleep a bit, writers will just monitor the queue using a mutex)
