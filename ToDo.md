@@ -9,3 +9,5 @@ An incomplete list of tasks for the project:
  * FaceDancer hardware compatibility (possibly not worth the time/effort)
  * Relay device over ethernet
  * config files to automatically start with certain device/host/filter/injectors
+ * LibUSB async transfers
+ * GadgetFS Multipacket reads
