@@ -1,13 +1,17 @@
 An incomplete list of tasks for the project:
- * Decide on how many debug/verbosity levels we should have and set prints appropriately and add any additional ones needed. (Eg relay thread start/stop)
- * See if we can programatically disconnect the host device
- * Isochronous transfers
- * See if there are any other standard control requests we need to do something special for
- * Write c wrappers for the classes where needed
- * Make it into a library
- * FaceDancer software compatibility
- * FaceDancer hardware compatibility (possibly not worth the time/effort)
+Larger tasks (require some discussion and knowledge of existing code)
  * Relay device over ethernet
- * config files to automatically start with certain device/host/filter/injectors
+ * Isochronous transfers
  * LibUSB async transfers
  * GadgetFS Multipacket reads
+ * See if we can programatically disconnect the host device
+ * See if there are any other standard control requests we need to do something special for
+ * FaceDancer software compatibility
+ * FaceDancer hardware compatibility (possibly not worth the time/effort)
+
+Smaller / independant tasks (good for newcomers to the project)
+ * Check return values from malloc(), memcpy(), etc
+ * Decide on how many debug/verbosity levels we should have and set prints appropriately and add any additional ones needed. (Eg relay thread start/stop)
+ * Language bindings, especially for packet filters, host/device proxies - python, C, etc
+ * Make USBProxy into a library - split out optional sections as plugins, and command line tool as example
+ * Make host/device proxy and filters runtime configurable - config files, args passed to usb-mitm, etc
