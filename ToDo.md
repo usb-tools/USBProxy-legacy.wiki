@@ -1,5 +1,8 @@
-An incomplete list of tasks for the project:
-Larger tasks (require some discussion and knowledge of existing code)
+An incomplete list of tasks for the project
+
+Larger tasks
+------------
+Require some discussion and knowledge of existing code)
  * Relay device over ethernet
  * Isochronous transfers
  * LibUSB async transfers
@@ -9,7 +12,9 @@ Larger tasks (require some discussion and knowledge of existing code)
  * FaceDancer software compatibility
  * FaceDancer hardware compatibility (possibly not worth the time/effort)
 
-Smaller / independant tasks (good for newcomers to the project)
+Smaller / independent tasks
+---------------------------
+Good for newcomers to the project
  * Check return values from malloc(), memcpy(), etc
  * Decide on how many debug/verbosity levels we should have and set prints appropriately and add any additional ones needed. (Eg relay thread start/stop)
  * Language bindings, especially for packet filters, host/device proxies - python, C, etc
