@@ -9,8 +9,12 @@ Require some discussion and knowledge of existing code)
  * GadgetFS Multipacket reads
  * See if we can programatically disconnect the host device
  * See if there are any other standard control requests we need to do something special for
+   * update active interface in interfacegroup and active endpoints upon set interface request
+   * proper handling of multiple set configs in a session (deactivate old endpoints, activate new ones, leave unchanged ones alone
  * FaceDancer software compatibility
  * FaceDancer hardware compatibility (possibly not worth the time/effort)
+ * retry incomplete libusb transfers
+ * handling of device/host connects/disconnects/reconnects
 
 Smaller / independent tasks
 ---------------------------
