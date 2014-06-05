@@ -17,6 +17,7 @@ Require some discussion and knowledge of existing code)
  * retry incomplete libusb transfers
  * handling of device/host connects/disconnects/reconnects
  * Act as a hub to proxy multiple devices
+ * Test mode for development on a host without a USB device controller (kernel module to present device?)
 
 Smaller / independent tasks
 ---------------------------
