@@ -13,8 +13,10 @@ Require some discussion and knowledge of existing code)
    * proper handling of multiple set configs in a session (deactivate old endpoints, activate new ones, leave unchanged ones alone
  * FaceDancer software compatibility
  * FaceDancer hardware compatibility (possibly not worth the time/effort)
+ * Support other hardware - Parallella, Olimex Lime, USB3380kl
  * retry incomplete libusb transfers
  * handling of device/host connects/disconnects/reconnects
+ * Act as a hub to proxy multiple devices
 
 Smaller / independent tasks
 ---------------------------
