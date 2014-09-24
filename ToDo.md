@@ -18,6 +18,7 @@ Require some discussion and knowledge of existing code)
  * handling of device/host connects/disconnects/reconnects
  * Act as a hub to proxy multiple devices
  * Test mode for development on a host without a USB device controller (kernel module to present device?)
+ * Implement USBProxy module for gadget_configfs (See Documentation/usb/gadget_configfs.txt from 3.16 for example)
 
 Smaller / independent tasks
 ---------------------------
