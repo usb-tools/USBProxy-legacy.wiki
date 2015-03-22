@@ -28,4 +28,6 @@ cd build
 LDFLAGS=-L/opt/cross/some_sysroot/usr/lib CFLAGS=-I/opt/cross/some_sysroot/usr/include CXXFLAGS=$CFLAGS CC=/opt/cross/gcc-linaro-arm-linux-gnueabihf-4.9-2014.07_linux/bin/arm-linux-gnueabihf-gcc CXX=/opt/cross/gcc-linaro-arm-linux-gnueabihf-4.9-2014.07_linux/bin/arm-linux-gnueabihf-g++ cmake ..
 make all -j10
 
+If linking fails about incompatible /lib/libc.so.6 , also add LD=/opt/cross...../....-gnueabihf-ld
+
 Put it all on the SD card, boot, start usb-mitm and enjoy your own embedded USB-Proxy device.
