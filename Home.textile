@@ -29,5 +29,6 @@ LDFLAGS=-L/opt/cross/some_sysroot/usr/lib CFLAGS=-I/opt/cross/some_sysroot/usr/i
 make all -j10
 
 If linking fails about incompatible /lib/libc.so.6 , also add LD=/opt/cross...../....-gnueabihf-ld
+You also have to make sure your --sysroot=... is set correctly on both gcc, g++ & ld.
 
 Put it all on the SD card, boot, start usb-mitm and enjoy your own embedded USB-Proxy device.
