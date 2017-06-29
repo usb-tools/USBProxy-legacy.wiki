@@ -1,6 +1,6 @@
 Hardware:
 
-Beaglebone Black Embest rev C + Symbol USB barcode scanner
+Beaglebone Black Embest rev C
 
 
 Software:
